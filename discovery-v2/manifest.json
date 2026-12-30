@@ -1,10 +1,10 @@
 {
   "schema": "admas-discovery-release-manifest/v1",
-  "version": "2.5.0",
+  "version": "2.5.1",
   "gateway_compat": "0.5.0",
-  "released_at": "2026-12-30T17:31:53Z",
-  "sha256": "62bb98558deac36e7688e9af801a3ded46392ea1411f70bf16f55b00f31f5a8d",
-  "size_bytes": 70081,
+  "released_at": "2026-12-30T17:45:01Z",
+  "sha256": "b1c983d4bec7d450b412fe48f67d418279aa26c2e6ec35774143b76c62ad35ac",
+  "size_bytes": 70801,
   "bundle_url": "https://raw.githubusercontent.com/zagomarketing-crypto/admas-media-cdn/main/discovery-v2/bundle.tar.gz",
   "install_url": "https://raw.githubusercontent.com/zagomarketing-crypto/admas-media-cdn/main/discovery-v2/install.sh",
   "changelog": [
