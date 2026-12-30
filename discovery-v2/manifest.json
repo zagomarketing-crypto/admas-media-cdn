@@ -1,0 +1,16 @@
+{
+  "schema": "admas-discovery-release-manifest/v1",
+  "version": "2.5.0",
+  "gateway_compat": "0.5.0",
+  "released_at": "2026-12-30T17:23:30Z",
+  "sha256": "c241d4d6b60fadd1eeb26dfe2c2f2bbbd554db89b01ddc3540c3b7e8819ba2dc",
+  "size_bytes": 70072,
+  "bundle_url": "https://zagomarketing-crypto.github.io/admas-media-cdn/discovery-v2/bundle.tar.gz",
+  "install_url": "https://zagomarketing-crypto.github.io/admas-media-cdn/discovery-v2/install.sh",
+  "changelog": [
+    "Sync Global Demand Intelligence V0.5.0 (13 offline cards: overview + 6 scored opportunities + 6 Gemini 8-dim insights)",
+    "Preserve all 16 original channels, historical archive, book library, and auto-collection",
+    "Remove legacy green cloud redirect links; 100% local offline reading",
+    "Add dynamic Gateway channel auto-discovery + SHA-256 verified auto-update with rollback"
+  ]
+}
