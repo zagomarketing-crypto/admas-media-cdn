@@ -1,16 +1,24 @@
 {
   "schema": "admas-discovery-release-manifest/v1",
-  "version": "2.5.1",
+  "version": "2.5.2",
   "gateway_compat": "0.5.0",
-  "released_at": "2026-12-30T17:45:01Z",
-  "sha256": "b1c983d4bec7d450b412fe48f67d418279aa26c2e6ec35774143b76c62ad35ac",
-  "size_bytes": 70801,
+  "released_at": "2026-12-31T16:59:23Z",
+  "sha256": "9fd472a42370d757971f3a3a1c5e7f2458a8be4b5b5885c2a1d642915ae75347",
+  "size_bytes": 75900,
   "bundle_url": "https://raw.githubusercontent.com/zagomarketing-crypto/admas-media-cdn/main/discovery-v2/bundle.tar.gz",
   "install_url": "https://raw.githubusercontent.com/zagomarketing-crypto/admas-media-cdn/main/discovery-v2/install.sh",
+  "version_registry": {
+    "cdn_latest_discovery": "2.5.2",
+    "gateway_compat": "0.5.0",
+    "github_source_repo": "zagomarketing-crypto/admas-creative-engine",
+    "github_source_branch": "feat/admas-ai-gateway-mvp",
+    "cloud_vault_repo": "zagomarketing-crypto/admas-discovery"
+  },
   "changelog": [
-    "Sync Global Demand Intelligence V0.5.0 (13 offline cards: overview + 6 scored opportunities + 6 Gemini 8-dim insights)",
-    "Preserve all 16 original channels, historical archive, book library, and auto-collection",
-    "Remove legacy green cloud redirect links; 100% local offline reading",
-    "Add dynamic Gateway channel auto-discovery + SHA-256 verified auto-update with rollback"
+    "Fix auto-update rolled_back via isolated staging extraction, retry separation (network_retry vs rolled_back), 30m retry backoff, and full update_history.jsonl audit log",
+    "Fix 4-hour Dubai scheduled collection slots (00/04/08/12/16/20 UTC+4) so missed windows always trigger immediate catch-up",
+    "Replace static green homepage status with real-time dynamic health check based on actual sync/collection timestamps, daemon heartbeat, and update errors",
+    "Harden Termux supervisor with atomic flock lock, daemon_heartbeat.json, periodic wake-lock refresh, and termux-job-scheduler Android Doze watchdog",
+    "Preserve all existing items (317+), 13 V0.5 opportunities, 30 Drive synced files, and all 16 original channels"
   ]
 }
