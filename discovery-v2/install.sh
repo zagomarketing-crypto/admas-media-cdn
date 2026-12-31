@@ -99,14 +99,14 @@ set_env_kv "ADMAS_UPDATE_MANIFEST_URL" "https://raw.githubusercontent.com/zagoma
 echo "[3/7] 已有只读授权配置已保留 ($ENV_FILE, chmod 600)，已开启隔离预检自动增量更新。"
 
 # 4. Verify SHA-256 & extract self-contained V2.5.2 code + UI bundle via isolated staging dir
-python3 - "$SCRIPT_DST" "9fd472a42370d757971f3a3a1c5e7f2458a8be4b5b5885c2a1d642915ae75347" <<'PYEOF'
+python3 - "$SCRIPT_DST" "42199ae7f3d4a2fc2f5ac3d51df352ce1f0128580c878ed993d1e1cd8653ed7e" <<'PYEOF'
 import base64, hashlib, io, shutil, sys, tarfile
 from pathlib import Path
 
 dst = Path(sys.argv[1])
 expected_sha = sys.argv[2].strip().lower()
 raw = base64.b64decode("""
-H4sIAOuJNmsC/+y9eVcbWbIvev72p8hLr66GNiDAY3kdd18M2OUqTw3YNfj66SRSAioLidKAi/Lz
+H4sIADKKNmsC/+y9eVcbWbIvev72p8hLr66GNiDAY3kdd18M2OUqTw3YNfj66SRSAioLidKAi/Lz
 W2AbEDM2s8EGbGPwBNjGBsS01vko3cqU9Fffj/Bi2JlKSSkhKFd3n3tPrW4Dmbmn2LFj/yJ27AjZ
 2ST77U6X3+FtUXyttn/7Df4rgf9OHDtGP+G/1J/0e+mx0rKjx0uP0PPS0tJjJf8mHfu3f8B/QX9A
 9kFX/u3/zv/klPlvKbMHXbZ/9vyXlZ44+t/z/8+Yf7vd5XEF7Pbi5tbPOv/Hjx7dx/wfKTt64t+k
